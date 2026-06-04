@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: #060910;
+    color: #e2e8f0;
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      "PingFang SC",
+      "Hiragino Sans GB",
+      "Microsoft YaHei",
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: rgba(0, 119, 255, 0.3);
+    color: #fff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-[#0077FF] to-[#4DA3FF] bg-clip-text text-transparent;
+  }
+
+  .tencent-card {
+    @apply rounded-2xl border border-[#1E293B] bg-[#111827]/80 backdrop-blur-sm
+           transition-all duration-300 hover:border-[#0077FF]/50 hover:shadow-lg hover:shadow-[#0077FF]/10;
+  }
+
+  .chat-bubble-user {
+    @apply rounded-2xl rounded-br-md bg-[#0077FF] px-4 py-3 text-white;
+  }
+
+  .chat-bubble-ai {
+    @apply rounded-2xl rounded-bl-md bg-[#1E293B] px-4 py-3 text-slate-200;
+  }
+}
